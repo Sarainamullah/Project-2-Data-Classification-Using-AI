@@ -39,9 +39,6 @@ Build a basic classification model using a small dataset, covering:
 
 ##  How to Run
 ```bash
-# 1. Clone the repository
-git clone <your-repo-url>
-cd project2-data-classification
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -60,3 +57,4 @@ project2-data-classification/
 
 ##  Author
 DecodeLabs AI Engineering Intern
+
