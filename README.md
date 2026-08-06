@@ -1,24 +1,24 @@
 # Project 2: Data Classification Using AI
 
-## 📌 Overview
+##  Overview
 This project is part of **DecodeLabs' AI Engineering Track**. It demonstrates the
 fundamental **Supervised Learning** pipeline — teaching a machine to recognize
 patterns in data and classify new, unseen samples.
 
-## 🎯 Objective
+##  Objective
 Build a basic classification model using a small dataset, covering:
 - Loading and understanding a dataset
 - Splitting data into training and testing sets
 - Applying a simple classification algorithm
 - Evaluating model performance
 
-## 📊 Dataset
+##  Dataset
 **Iris Flower Dataset** (built into `scikit-learn`)
 - 150 samples
 - 4 features: sepal length, sepal width, petal length, petal width
 - 3 target classes: Setosa, Versicolor, Virginica
 
-## 🧠 Algorithm Used
+##  Algorithm Used
 **K-Nearest Neighbors (KNN)** with `k=3`
 
 ## ⚙️ Pipeline
@@ -28,16 +28,16 @@ Build a basic classification model using a small dataset, covering:
 4. **Evaluate** — Measure accuracy, precision, recall, F1-score, and confusion matrix on the test set.
 5. **Bonus** — Predict the class of a brand-new, unseen flower sample.
 
-## 📈 Results
+##  Results
 - **Test Accuracy:** 100%
 - Precision / Recall / F1-score: 1.00 across all three classes
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - Python 3
 - scikit-learn
 - pandas
 
-## ▶️ How to Run
+##  How to Run
 ```bash
 # 1. Clone the repository
 git clone <your-repo-url>
@@ -50,7 +50,7 @@ pip install -r requirements.txt
 python project2_classification.py
 ```
 
-## 📂 File Structure
+##  File Structure
 ```
 project2-data-classification/
 ├── project2_classification.py   # Main source code
@@ -58,5 +58,5 @@ project2-data-classification/
 └── requirements.txt             # Python dependencies
 ```
 
-## ✍️ Author
+##  Author
 DecodeLabs AI Engineering Intern
